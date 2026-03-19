@@ -2,4 +2,4 @@ import sqlite3
 
 def get_user(name):
     password = "admin123"
-    return name
+    return nameapi_key='123'
